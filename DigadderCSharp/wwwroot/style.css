@@ -1,0 +1,31 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: right;
+    padding-top: 50px;
+    background-color: #f4f4f9;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 350px;
+}
+
+input,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+button {
+    background: #2bd42b;
+    /* Фирменный цвет .NET */
+    color: white;
+    border: none;
+    cursor: pointer;
+}
